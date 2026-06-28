@@ -1,0 +1,205 @@
+.bodyWrapper {
+  background-color: #ffffff;
+  color: #111;
+  padding: 40px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px 1fr 280px;
+  gap: 30px;
+}
+
+/* Sidebar Left */
+.syncBtn {
+  background: var(--orange-bright);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  width: 100%;
+  font-weight: 600;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.syncBtn:disabled {
+  opacity: 0.8;
+  cursor: default;
+}
+
+.categoriesPanel {
+  background: var(--primary);
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+}
+
+.categoriesPanel h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.catItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.catItem.active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Main Content */
+.mainHeader h1 {
+  font-size: 32px;
+  color: var(--primary);
+}
+
+.mainHeader p {
+  color: var(--orange-bright);
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.searchBarContainer {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.searchInput {
+  flex: 1;
+  background: var(--primary);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  color: white;
+}
+
+.filterBtn, .sortBtn {
+  background: var(--orange-bright);
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.devicesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.deviceCard {
+  background: var(--primary);
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+}
+
+.deviceTop {
+  margin-bottom: 20px;
+}
+
+.deviceInfo h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.deviceInfo span {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.deviceStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
+
+.statGroup span {
+  display: block;
+  font-size: 10px;
+  opacity: 0.6;
+  margin-bottom: 5px;
+}
+
+.statGroup p {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* System Health */
+.healthPanel {
+  background: var(--primary);
+  border-radius: 25px;
+  padding: 25px;
+  color: white;
+  text-align: center;
+}
+
+.healthPanel h3 {
+  font-size: 16px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.progressCircle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background 0.5s ease;
+}
+
+.progressCircle::before {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.circleText {
+  position: relative;
+  z-index: 1;
+}
+
+.circleText h2 {
+  font-size: 32px;
+}
+
+.circleText span {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.healthStats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.hStatCard {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 15px;
+}

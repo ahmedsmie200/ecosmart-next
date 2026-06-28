@@ -1,0 +1,127 @@
+.bodyWrapper {
+  background-color: #f8f9fc;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.peakContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.peakHeader {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.peakHeader h1 {
+  color: var(--primary);
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.peakHeader p {
+  color: var(--orange-bright);
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.statCard {
+  background: var(--primary);
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+}
+
+.statCard .label {
+  font-size: 12px;
+  color: var(--text-light);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.statCard .value {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.statCard .value.highlight {
+  color: var(--orange-bright);
+}
+
+.statCard .subtext {
+  font-size: 11px;
+  color: var(--text-purple);
+}
+
+.chartCard {
+  background: var(--primary);
+  padding: 25px;
+  border-radius: 15px;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.chartCard h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #fff;
+}
+
+.sectionLabel {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.rateRow {
+  background: var(--primary);
+  padding: 18px 25px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #fff;
+  transition: transform 0.3s;
+}
+
+.rateRow:hover {
+  transform: scale(1.02);
+}
+
+.rateInfo strong {
+  font-size: 15px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.rateInfo p {
+  font-size: 12px;
+  color: var(--text-purple);
+}
+
+.badge {
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 80px;
+  text-align: center;
+}
+
+.badge.low { background: #3e5c3e; color: #a3e635; }
+.badge.medium { background: #4c1d95; color: #c4b0f0; border: 1px solid #6d28d9; }
+.badge.high { background: #7c2d12; color: #fb923c; }

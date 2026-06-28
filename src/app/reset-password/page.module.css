@@ -1,0 +1,170 @@
+
+.pageWrapper {
+  background: #2b0f54;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.mainLoginHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.mainLoginHeader h1 {
+  font-size: 54px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.mainLoginHeader p.tagline,
+.tagline {
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.contentContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.formCard {
+  background: white;
+  padding: 40px;
+  border-radius: 26px;
+  width: 100%;
+  max-width: 430px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.formCard h2 {
+  text-align: center;
+  color: #2b0f54;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtext {
+  text-align: center;
+  color: #7f8c8d;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+}
+
+.inputGroup label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2b0f54;
+  margin-bottom: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWrapper i {
+  position: absolute;
+  left: 15px;
+  color: #95a5a6;
+  font-size: 14px;
+}
+
+.inputWrapper input {
+  width: 100%;
+  padding: 14px 15px 14px 45px;
+  border: 1px solid #eaeeec;
+  border-radius: 12px;
+  outline: none;
+  font-size: 14px;
+  background-color: #fafafa;
+  color: #2b0f54;
+}
+
+.btnLogin {
+  width: 100%;
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(249, 115, 22, 0.3);
+  margin-top: 10px;
+}
+
+.btnLogin:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.signupLink {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #7f8c8d;
+}
+
+.signupLink a {
+  color: #f97316;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.errorMessage {
+  background-color: #fdecea;
+  color: #c0392b;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.successMessage {
+  background-color: #eafaf1;
+  color: #27ae60;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.bottomNav {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  gap: 20px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 900px) {
+  .mainLoginHeader h1 {
+    font-size: 42px;
+  }
+  .bottomNav {
+    position: relative;
+    right: auto;
+    margin-top: 50px;
+  }
+}
